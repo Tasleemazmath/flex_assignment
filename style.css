@@ -1,0 +1,301 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.top-nav {
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ig-logo {
+  width: 110px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.btn-login {
+  background: #0095f6;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-signup {
+  background: transparent;
+  border: none;
+  color: #fff;
+  margin-left: 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* PROFILE */
+
+.profile-section {
+  width: 900px;
+  margin: 50px auto 20px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.row-1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.username {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.verified-icon,
+.more-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.row-2 {
+  display: flex;
+  gap: 30px;
+  font-size: 16px;
+}
+
+.company {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.bio {
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* TABS */
+
+.tab-bar {
+  width: 900px;
+  margin: 30px auto;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  border-top: 1px solid #222;
+  border-bottom: 1px solid #222;
+  padding: 15px 0;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.tab.active {
+  opacity: 1;
+  border-top: 2px solid #fff;
+}
+
+.tab-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.tab-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* LARGE REELS SECTION */
+
+.large-reels {
+  width: 900px;
+  margin: 40px auto;
+  display: flex;
+  gap: 10px;
+}
+
+.reel-card {
+  position: relative;
+  flex: 1;
+}
+
+.reel-img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.reel-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  width: 70%;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.reel-button {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #000;
+}
+
+/* RELATED ACCOUNTS */
+
+.related-section {
+  width: 900px;
+  margin: 40px auto;
+}
+
+.related-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.related-header h3 {
+  font-size: 18px;
+}
+
+.see-all {
+  font-size: 14px;
+  color: #0095f6;
+  cursor: pointer;
+}
+
+.related-scroll {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+}
+
+.related-card {
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  width: 170px;
+  text-align: center;
+}
+
+.related-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.related-username {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.related-verify {
+  width: 12px;
+  height: 12px;
+}
+
+.related-name {
+  color: #bbb;
+  font-size: 12px;
+  margin: 5px 0 10px;
+}
+
+.follow-btn {
+  width: 100%;
+  background: #0095f6;
+  padding: 6px;
+  border-radius: 8px;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* POSTS GRID */
+
+.posts-grid {
+  width: 900px;
+  margin: 40px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.post {
+  position: relative;
+  width: calc(33.333% - 4px);
+  background: #111;
+}
+
+.post img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-type-icon {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 18px;
+  height: 18px;
+}
+
+/* FOOTER */
+
+.footer {
+  width: 900px;
+  margin: 50px auto;
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+}
